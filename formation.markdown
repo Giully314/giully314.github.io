@@ -191,13 +191,14 @@ Book Proofs by Jay Cummings
 Book Elements of set theory by Herbert B. Enderton  
 Course [MIT Signal and Systems](https://ocw.mit.edu/courses/6-003-signals-and-systems-fall-2011/) (pause)   
 Book Algebra by Michael Artin (pause)   
-Book A beginner's guide to mathematical logic by Raymond M. Smullyan    
+Book A beginner's guide to mathematical logic by Raymond M. Smullyan (current)  
 Book [Category theory for programmers](https://bartoszmilewski.com/2014/10/28/category-theory-for-programmers-the-preface/) by Bartosz Milewski (pause)   
 Book Analysis 1 by Terence Tao  
 Course [MIT Real analysis](https://ocw.mit.edu/courses/18-100b-real-analysis-spring-2025/pages/syllabus/)   
 Book Probability and information: An integrated approach by David Applebaum (pause)  
 Book Elementary Real Analysis by Andrew M. Bruckner, Brian S Thomson, and Judith B. Bruckner (text reference of mit course)   
 Course [MIT Introduction to metric spaces](https://ocw.mit.edu/courses/18-s190-introduction-to-metric-spaces-january-iap-2023/pages/syllabus/) (pause)  
+Book Nonlinear dynamics and Chaos by Steven Strogatz (current)  
 
 ## Economics
 Course [Yale Game theory](https://youtu.be/nM3rTU927io?si=f1IrZ8YQNt_pIX6g) (pause)  

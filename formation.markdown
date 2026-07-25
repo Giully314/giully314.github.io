@@ -80,7 +80,7 @@ Book Design data intensive applications by Martin Kleppmann (current)
 Book Database System Concepts by Abraham Silberschatz, Henry F. Korth, and S. Sudarshan  
 Course [CMU Intro to database systems](https://15445.courses.cs.cmu.edu/fall2024/) (pause)  
 Book Database design for mere mortals by Michael J. Hernandez   
-Book Database internals by Alex Petrov (current)   
+Book Database internals by Alex Petrov  
 
 
 ### Performance, parallel programming and distributed systems
@@ -92,7 +92,7 @@ Book Distributed Systems by Andrew S. Tanenbaum and Maarten van Steen (pause)
 Book Programming massively parallel processors, A hands-on approach by Hwu, Kirk, Hajj (pause)  
 Course [Computer enhance](https://www.computerenhance.com/p/table-of-contents) by Casey Muratori (pause)   
 Book Performance analysis and tuing on modern cpus by Denis Bakhvalov  
-Book Systems Performance Enterprise and cloud by Brendan Gregg (current)  
+Book Systems Performance Enterprise and cloud by Brendan Gregg   
 
 
 

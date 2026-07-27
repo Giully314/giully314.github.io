@@ -74,7 +74,7 @@ Book Let's Go by Alex Edwards
 Book Let's Go further by Alex Edwards  
 [Fastapi all tutorials](https://fastapi.tiangolo.com/learn/)  
 Book Architecture Patterns with Python by  Bob Gregory and Harry Percival  
-Book Design data intensive applications by Martin Kleppmann (current)  
+Book Design data intensive applications by Martin Kleppmann   
 
 ### Databases
 Book Database System Concepts by Abraham Silberschatz, Henry F. Korth, and S. Sudarshan  
@@ -164,8 +164,8 @@ Book Interpretable AI by Ajay Thampi (pause)
 Course [Stanford CS324 Large language models](https://stanford-cs324.github.io/winter2022/)    
 Course [Stanford CS336 Language modeling from scratch](https://www.youtube.com/watch?v=SQ3fZ1sAqXI&list=PLoROMvodv4rOY23Y0BoGoBGgQ1zmU_MT_) (pause)   
 Book Large Language Models: A Deep Dive: Bridging Theory and Practice by Garrett Somers, Sarah Sorenson, Uday Kamath, Kevin Keenan (pause)  
-Book Artificial intelligence a modern approach by Peter Norvig and Stuart J. Russell (pause)  
-Book [How to scale your model (known as The scaling book)](https://jax-ml.github.io/scaling-book/) (current)  
+Book Artificial intelligence a modern approach by Peter Norvig and Stuart J. Russell    
+Book [How to scale your model (known as The scaling book)](https://jax-ml.github.io/scaling-book/) (pause)  
 
 
 ### Theoretical computer science and programming languages
@@ -174,8 +174,8 @@ Book Introduction to the theory of computation by Michael Sipser (pause)
 Book The annotated Turing (about Turing's paper "On computable numbers") by Charles Petzold (pause)  
 Book [Crafting interpreters](https://craftinginterpreters.com/contents.html) by Robert Nystrom   
 Book Compilers principles, techniques and tool by Aho, Lam, Sethi, Ullman  
-Book Mathematics and Computation by Avi Wigderson (current)  
-Book Computability and Logic by George S. Boolos (current)  
+Book Mathematics and Computation by Avi Wigderson   
+Book Computability and Logic by George S. Boolos (pause)  
 
 
 ## Math
@@ -216,4 +216,5 @@ Book Molecular biology of the cell by Bruce Alberts (pause)
 ## Neuroscience & Psychology
 Course [MIT Introduction to Psychology](https://ocw.mit.edu/courses/9-00sc-introduction-to-psychology-fall-2011/)  
 Course [MIT The Human Brain](https://ocw.mit.edu/courses/9-13-the-human-brain-spring-2019/)   
+Book Theoretical neuroscience by Peter Dayan (current)   
 

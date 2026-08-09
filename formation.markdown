@@ -104,6 +104,7 @@ Book Advanced Algorithms and Data Structures by Marcello La Rocca
 Book The algorithm design manual by Steven Skiena   
 Book Elements of programming by Stepanov, McJones  
 Book The art of computer programming volume 1 by Donald Knuth (pause)  
+Course [Harvard Advanced algorithms](https://www.youtube.com/playlist?list=PL2SOU6wwxB0uP4rJgf5ayhHWgw7akUWSf) (current)   
 
 
 ### Computer architecture, Operating systems and Computer networks

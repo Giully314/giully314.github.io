@@ -104,7 +104,7 @@ Book Advanced Algorithms and Data Structures by Marcello La Rocca
 Book The algorithm design manual by Steven Skiena   
 Book Elements of programming by Stepanov, McJones  
 Book The art of computer programming volume 1 by Donald Knuth (pause)  
-Course [Harvard Advanced algorithms](https://www.youtube.com/playlist?list=PL2SOU6wwxB0uP4rJgf5ayhHWgw7akUWSf) (current)   
+Course [Harvard Advanced algorithms](https://www.youtube.com/playlist?list=PL2SOU6wwxB0uP4rJgf5ayhHWgw7akUWSf) (pause)   
 
 
 ### Computer architecture, Operating systems and Computer networks
@@ -167,6 +167,7 @@ Course [Stanford CS336 Language modeling from scratch](https://www.youtube.com/w
 Book Large Language Models: A Deep Dive: Bridging Theory and Practice by Garrett Somers, Sarah Sorenson, Uday Kamath, Kevin Keenan (pause)  
 Book Artificial intelligence a modern approach by Peter Norvig and Stuart J. Russell    
 Book [How to scale your model (known as The scaling book)](https://jax-ml.github.io/scaling-book/) (pause)  
+Course [Stanford CS229 ML](https://www.youtube.com/playlist?list=PLaqpC4kq8Gpw) (current)   
 
 
 ### Theoretical computer science and programming languages
@@ -177,6 +178,7 @@ Book [Crafting interpreters](https://craftinginterpreters.com/contents.html) by 
 Book Compilers principles, techniques and tool by Aho, Lam, Sethi, Ullman  
 Book Mathematics and Computation by Avi Wigderson   
 Book Computability and Logic by George S. Boolos (pause)  
+Book Engineering a Compiler by Keith D. Cooper and Linda Torczon (current)   
 
 
 ## Math
@@ -199,7 +201,7 @@ Course [MIT Real analysis](https://ocw.mit.edu/courses/18-100b-real-analysis-spr
 Book Probability and information: An integrated approach by David Applebaum (pause)  
 Book Elementary Real Analysis by Andrew M. Bruckner, Brian S Thomson, and Judith B. Bruckner (text reference of mit course)   
 Course [MIT Introduction to metric spaces](https://ocw.mit.edu/courses/18-s190-introduction-to-metric-spaces-january-iap-2023/pages/syllabus/) (pause)  
-Book Nonlinear dynamics and Chaos by Steven Strogatz (current)  
+Book Nonlinear dynamics and Chaos by Steven Strogatz (pause)  
 
 ## Economics
 Course [Yale Game theory](https://youtu.be/nM3rTU927io?si=f1IrZ8YQNt_pIX6g) (pause)  
@@ -217,5 +219,5 @@ Book Molecular biology of the cell by Bruce Alberts (pause)
 ## Neuroscience & Psychology
 Course [MIT Introduction to Psychology](https://ocw.mit.edu/courses/9-00sc-introduction-to-psychology-fall-2011/)  
 Course [MIT The Human Brain](https://ocw.mit.edu/courses/9-13-the-human-brain-spring-2019/)   
-Book Theoretical neuroscience by Peter Dayan (current)   
+Book Theoretical neuroscience by Peter Dayan (pause)   
 

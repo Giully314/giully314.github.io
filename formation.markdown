@@ -167,7 +167,7 @@ Course [Stanford CS336 Language modeling from scratch](https://www.youtube.com/w
 Book Large Language Models: A Deep Dive: Bridging Theory and Practice by Garrett Somers, Sarah Sorenson, Uday Kamath, Kevin Keenan (pause)  
 Book Artificial intelligence a modern approach by Peter Norvig and Stuart J. Russell    
 Book [How to scale your model (known as The scaling book)](https://jax-ml.github.io/scaling-book/) (pause)  
-Course [Stanford CS229 ML](https://www.youtube.com/playlist?list=PLaqpC4kq8Gpw) (current)   
+Course [Stanford CS229 ML 2026](https://www.youtube.com/playlist?list=PLaqpC4kq8Gpw) (current)   
 
 
 ### Theoretical computer science and programming languages
